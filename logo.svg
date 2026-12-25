@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Flick app icon">
+  <title>Flick</title>
+  <desc>Minimal purple app icon representing a quick flick transfer from one device to another.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="16" y1="16" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+
+    <linearGradient id="arc" x1="80" y1="158" x2="180" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle background -->
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="url(#bg)"/>
+
+  <!-- Origin dot -->
+  <circle cx="76" cy="184" r="15" fill="#FFFFFF" opacity="0.55"/>
+
+  <!-- Flick arc -->
+  <path d="M 88 154 C 100 112, 132 88, 180 88"
+        fill="none"
+        stroke="url(#arc)"
+        stroke-width="24"
+        stroke-linecap="round"/>
+
+  <!-- Arrowhead -->
+  <path d="M 148 58 L 182 88 L 148 118"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="24"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>
